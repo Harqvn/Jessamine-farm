@@ -1,9 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<!-- ALLOCATE SCRIPT -->
-<script src="https://widgets.allocate.co.uk/v1.js" async="async"></script>
-
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-05LDH4XR5H"></script>
 <script>
@@ -82,15 +79,14 @@
   <section class="booking section-pad" id="booking" style="background: var(--wool); min-height: 60vh;">
     <div class="wrap">
       <div style="background: var(--white); border: 1px solid rgba(30,42,32,0.1); padding: clamp(24px, 4vw, 48px); border-radius: 2px; box-shadow: 0 4px 24px rgba(0,0,0,0.02); max-width: 900px; margin: 0 auto;">
-        
-        <!-- ALLOCATE WIDGET -->
-        <div class="_allocate"
-             data-allocate-target="https://jessaminefarm.allocate.co.uk/"
-             data-allocate-widget="booking"
-             data-allocate-show-limit-name="true"
-             data-allocate-promo-code="true"
-             data-allocate-skip-single-options="none"
-             data-allocate-palette="#fff,#B9BD9C,#C4C08A">
+
+        <!-- QBOOK WIDGET -->
+        <div id="qbook_widget">
+          <script
+            src="https://secure.hotels.uk.com/js/widgets.js"
+            data-qbook="55895"
+            data-token="f0c12eef4d430c3ae76a1575532fd52f"
+            data-version="3"></script>
         </div>
 
       </div>
@@ -145,12 +141,12 @@
   menuToggle.addEventListener('click', () => {
     const isOpen = primaryNav.classList.toggle('open');
     menuToggle.setAttribute('aria-expanded', isOpen);
-    
+
     // Manage the blur effect to respect the CSS animation timing
     if (isOpen) {
       header.classList.add('menu-active');
     } else {
-      setTimeout(() => header.classList.remove('menu-active'), 400); 
+      setTimeout(() => header.classList.remove('menu-active'), 400);
     }
   });
 
