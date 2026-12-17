@@ -540,3 +540,7 @@
     *{animation-duration:0.01ms !important; transition-duration:0.01ms !important;}
     html{scroll-behavior:auto;}
   }
+
+
+/* Keep "Stay with us" green when the booking widget loads its own styles */
+html body section#stay.stay.section-pad{background-color:#35492F !important;}
